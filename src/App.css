@@ -1273,6 +1273,16 @@
     text-wrap: balance;
   }
 
+  /* The line under each title: ~10% smaller than the bottom text */
+  .program-card__meta,
+  .program-card--learn .program-card__meta,
+  .program-card--cosmic .program-card__meta,
+  .program-card--public .program-card__meta,
+  .program-card--open .program-card__meta,
+  .program-card--adult .program-card__meta {
+    font-size: clamp(7.1px, 1.98vw, 8.6px);
+  }
+
   .program-card--open .program-card__meta {
     line-height: calc(2 * var(--card-line-height-scale));
   }
@@ -1422,12 +1432,17 @@
     font-size: 5px;
   }
 
+  .program-card__bottom-meta {
+    font-size: 7.4px;
+  }
+
   .program-card__meta,
-  .program-card__bottom-meta,
+  .program-card--learn .program-card__meta,
+  .program-card--cosmic .program-card__meta,
   .program-card--public .program-card__meta,
   .program-card--open .program-card__meta,
   .program-card--adult .program-card__meta {
-    font-size: 7.4px;
+    font-size: 6.7px;
   }
 
   .program-card__actions,
