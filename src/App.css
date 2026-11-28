@@ -1360,7 +1360,7 @@
   }
 
   .program-card--cosmic .program-card__content {
-    transform: translateY(11px);
+    transform: translateY(8px);
   }
 
   .program-card--public .program-card__content {
