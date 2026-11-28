@@ -1311,7 +1311,7 @@
   }
 
   .program-card--cosmic .program-card__actions {
-    transform: translateY(2px);
+    transform: translateY(-1px);
   }
 
   .program-card__actions:not(.program-card__actions--multiple)
