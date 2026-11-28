@@ -1239,6 +1239,15 @@
     line-height: calc(1.3 * var(--card-line-height-scale));
   }
 
+  /*
+    COSMIC SKATE is ~4% wider than PUBLIC SKATE in Lulo,
+    so it's scaled down by that much and kept on one line.
+  */
+  .program-card--cosmic .program-card__title {
+    font-size: clamp(12.5px, 3.85vw, 17.3px);
+    white-space: nowrap;
+  }
+
   .program-card__divider {
     width: clamp(45px, 17vw, 62px);
 
