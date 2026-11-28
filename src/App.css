@@ -1881,6 +1881,13 @@
   }
 }
 
+@media (max-width: 500px) {
+  .program-card--open
+  .program-card__title {
+    font-size: clamp(11px, 3.2vw, 16px);
+  }
+}
+
 /* =========================================================
    1440PX+ — TALLER FEATURED PROGRAMS GRID
    CONTENT-DRIVEN HEIGHT — NO VH/DVH FEEDBACK LOOP
