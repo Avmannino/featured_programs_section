@@ -1290,7 +1290,7 @@
   .program-card--cosmic .program-card__meta {
     margin-top: 4px;
 
-    transform: translateY(-5px);
+    transform: translateY(-3px);
   }
 
   .program-card__meta-linebreak {
