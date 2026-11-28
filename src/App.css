@@ -1089,11 +1089,11 @@
   }
 
   .program-card--learn .program-button {
-    min-height: 39px;
+    min-height: 32px;
 
     padding:
-      7px
-      8px;
+      5px
+      12px;
 
     font-size: clamp(6px, 0.75vw, 7.5px);
   }
@@ -1388,6 +1388,10 @@
     gap: 10px;
   }
 
+  .program-card--learn .program-button__label {
+    font-size: 1.1em;
+  }
+
   .program-card--adult .program-card__title {
     font-size: clamp(12px, 3.7vw, 16px);
     line-height: calc(1.48 * var(--card-line-height-scale));
@@ -1456,6 +1460,17 @@
 @media (min-width: 1001px) and (max-width: 1200px) {
   .program-card--adult .program-card__title {
     line-height: calc(1.18 * var(--card-line-height-scale));
+  }
+}
+
+/* LEARN TO PLAY / LEARN TO SKATE: shorter, wider buttons */
+@media (min-width: 1001px) and (max-width: 1439px) {
+  .program-card--learn .program-button {
+    min-height: 38px;
+
+    padding:
+      8px
+      20px;
   }
 }
 
