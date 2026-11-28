@@ -693,11 +693,17 @@ function App() {
             aria-hidden="true"
           />
 
-          <img
-            className="featured-programs-header__logo"
-            src={`${BASE_URL}images/wings-arena-logo.png`}
-            alt="Wings Arena"
-          />
+          <picture className="featured-programs-header__logo-picture">
+            <source
+              media="(max-width: 767px)"
+              srcSet={`${BASE_URL}images/wings-arena-logo-mobile.png`}
+            />
+            <img
+              className="featured-programs-header__logo"
+              src={`${BASE_URL}images/wings-arena-logo.png`}
+              alt="Wings Arena"
+            />
+          </picture>
 
           <span
             className="featured-programs-header__rule"
