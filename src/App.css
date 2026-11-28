@@ -1397,7 +1397,7 @@
 
   .program-card--learn .program-button__label {
     font-size: 1.1em;
-    letter-spacing: 0.015em;
+    letter-spacing: -0.03em;
   }
 
   .program-card--adult .program-card__title {
