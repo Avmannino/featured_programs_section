@@ -100,15 +100,6 @@
   transform: translateY(16px);
 }
 
-.featured-programs-header__logo-picture {
-  display: block;
-}
-
-/*
-  Below 768px a copy of the logo with a taller gap
-  between WINGS and ARENA is swapped in (see <picture>
-  in App.jsx).
-*/
 .featured-programs-header__logo {
   display: block;
 
