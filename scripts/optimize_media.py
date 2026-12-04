@@ -46,7 +46,7 @@ BLURRED_HEIGHT = 360
 VIDEOS = [
     # (file, blur as a fraction of height, or None to keep the picture as-is)
     ("learn-to-play-skate.mp4", 0.0154),
-    ("open-hockey.mp4", 0.0154),
+    ("open-hockey.mp4", 0.02),  # A little more blur than the other cards
     ("birthday.mp4", 0.036),
     ("adult-hockey-classes.mp4", 0.0154),
     ("public-skate.mp4", 0.0154),

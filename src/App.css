@@ -658,6 +658,54 @@
   transform: translateY(-3px);
 }
 
+/* Slightly larger than the breakpoint size set on the paragraph */
+.program-card--open .program-card__meta-text {
+  font-size: 1.15em;
+}
+
+/* Grows upward from its bottom edge, so the title doesn't move */
+.program-card--open .program-card__logo {
+  scale: 1.15;
+  transform-origin: center bottom;
+}
+
+/*
+  The divider and everything below it are lowered; the logo and
+  title keep their place. To move them all, change --drop.
+*/
+.program-card--open .program-card__content {
+  --drop: 6px;
+}
+
+.program-card--open .program-card__actions,
+.program-card--open .program-card__bottom-meta {
+  transform: translateY(calc(var(--drop) + 8px));
+}
+
+/*
+  Centers the subtext between the divider and the button: equal
+  margins on both sides, then half of the button's extra 8px. The
+  em part offsets Lulo's capitals sitting high in their line.
+*/
+.program-card--open .program-card__divider {
+  margin-bottom: clamp(13.5px, 1.55vw, 20px);
+
+  transform: translateY(var(--drop));
+}
+
+.program-card--open .program-card__actions {
+  margin-top: clamp(13.5px, 1.55vw, 20px);
+}
+
+.program-card--open .program-card__meta {
+  transform: translateY(calc(var(--drop) + 4px + 0.09em));
+}
+
+/* Larger than the 0.85em used below the other cards' buttons */
+.program-card--open .program-card__bottom-meta-text {
+  font-size: 1em;
+}
+
 /* =========================================================
    LARGE DESKTOP
    ========================================================= */
@@ -1833,11 +1881,11 @@
 }
 
 /* =========================================================
-   ADULT HOCKEY CLASSES TITLE
+   WOMENS ADULT HOCKEY CLASSES TITLE
 
    Simple two-line centered stack:
-   ADULT HOCKEY
-   CLASSES
+   WOMENS ADULT
+   HOCKEY CLASSES
    ========================================================= */
 
 .program-card--adult
@@ -1873,10 +1921,10 @@
 }
 
 /* =========================================================
-   WOMENS ADULT HOCKEY CLASSES TITLE
+   SPRING IN-HOUSE LEAGUE TITLE
 
-   WOMENS ADULT
-   HOCKEY CLASSES
+   SPRING IN-HOUSE
+   LEAGUE
    ========================================================= */
 
 .program-card--open
@@ -1911,10 +1959,10 @@
 }
 
 /*
-  HOCKEY CLASSES always gets its own line. WOMENS and
-  ADULT sit side by side above it if they fit, but wrap
-  onto separate lines if the card is too narrow, rather
-  than overflowing.
+  LEAGUE always gets its own line. SPRING and IN-HOUSE
+  sit side by side above it if they fit, but wrap onto
+  separate lines if the card is too narrow, rather than
+  overflowing.
 */
 
 .program-card--open
@@ -1931,6 +1979,8 @@
 
 @media (max-width: 500px) {
   .program-card--open
+  .program-card__title,
+  .program-card--adult
   .program-card__title {
     font-size: clamp(11px, 3.2vw, 16px);
   }

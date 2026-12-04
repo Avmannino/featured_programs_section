@@ -28,15 +28,15 @@ const programs = [
   {
     id: "open",
     video: "videos/optimized/open-hockey.mp4",
-    logo: "images/optimized/wings-arena-white-alt.webp",
-    titleLines: ["WOMENS", "ADULT", "HOCKEY CLASSES"],
-    meta: "THURSDAYS 11AM - 12PM",
-    metaTime: "11AM - 12PM",
-    bottomMeta: "NO REGISTRATION NECESSARY, JUST DROP IN!",
+    logo: "images/optimized/wings-arena-logo-alt.webp",
+    registration: "REGISTRATION IS OPEN",
+    titleLines: ["SPRING", "IN-HOUSE", "LEAGUE"],
+    meta: "BEGINNING APRIL 2ND",
+    bottomMeta: "MITES THRU U16/U18",
     actions: [
       {
-        label: "LEARN MORE",
-        href: "https://www.wingsarena.com/womens-adult-hockey-classes",
+        label: "INFO & REGISTRATION",
+        href: "https://www.wingsarena.com/spring-inhouse-league",
         tone: "red",
       },
     ],
@@ -66,14 +66,14 @@ const programs = [
     video: "videos/optimized/adult-hockey-classes.mp4",
     playbackRate: 0.5,
     logo: "images/optimized/wings-arena-logo-alt.webp",
-    registration: "REGISTRATION IS OPEN",
-    titleLines: ["ADULT HOCKEY", "CLASSES"],
-    meta: "TUESDAY MORNINGS | NOV - FEB",
-    metaBreakBeforeLastPipe: true,
+    titleLines: ["WOMENS ADULT", "HOCKEY CLASSES"],
+    meta: "THURSDAYS 11AM - 12PM",
+    metaTime: "11AM - 12PM",
+    bottomMeta: "NO REGISTRATION NECESSARY, JUST DROP IN!",
     actions: [
       {
-        label: "INFO & REGISTRATION",
-        href: "https://www.wingsarena.com/adult-hockey-classes",
+        label: "LEARN MORE",
+        href: "https://www.wingsarena.com/womens-adult-hockey-classes",
         tone: "red",
       },
     ],
@@ -642,11 +642,13 @@ function ProgramCard({ program }) {
 
         {program.meta && (
           <p className="program-card__meta">
-            {renderMetaWithPipes(
-              program.meta,
-              program.metaBreakBeforeLastPipe,
-              program.metaTime
-            )}
+            <span className="program-card__meta-text">
+              {renderMetaWithPipes(
+                program.meta,
+                program.metaBreakBeforeLastPipe,
+                program.metaTime
+              )}
+            </span>
           </p>
         )}
 
