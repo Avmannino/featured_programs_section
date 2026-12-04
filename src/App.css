@@ -1989,8 +1989,13 @@
 
     row-gap: 2px;
 
-    font-size: clamp(11px, 3.4vw, 20px);
+    font-size: clamp(10.2px, 3.2vw, 19px);
     line-height: calc(1.45 * var(--card-line-height-scale));
+  }
+
+  /* 5px further below the button than on desktop */
+  .program-card--open .program-card__bottom-meta {
+    transform: translateY(calc(var(--drop) + 13px));
   }
 
   .program-card--open
