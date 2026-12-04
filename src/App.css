@@ -1973,7 +1973,15 @@
 @media (max-width: 767px) {
   .program-card--open
   .program-card__title {
-    /* Uses some of the side padding so SPRING IN-HOUSE fits on one line */
+    /*
+      Mobile: SPRING, then IN-HOUSE LEAGUE. A grid can't wrap, so
+      the title always stays on two lines.
+    */
+    display: grid;
+
+    grid-template-columns: auto auto;
+
+    /* Uses some of the side padding to fit IN-HOUSE LEAGUE */
     width: calc(100% + 12px);
     max-width: none;
 
@@ -1981,8 +1989,13 @@
 
     row-gap: 2px;
 
-    font-size: clamp(11px, 3.55vw, 20px);
+    font-size: clamp(11px, 3.4vw, 20px);
     line-height: calc(1.45 * var(--card-line-height-scale));
+  }
+
+  .program-card--open
+  .program-card__title span:first-child {
+    grid-column: 1 / -1;
   }
 }
 
