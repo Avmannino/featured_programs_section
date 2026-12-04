@@ -1973,13 +1973,20 @@
 @media (max-width: 767px) {
   .program-card--open
   .program-card__title {
+    /* Uses some of the side padding so SPRING IN-HOUSE fits on one line */
+    width: calc(100% + 12px);
+    max-width: none;
+
+    margin: 0 -6px;
+
     row-gap: 2px;
+
+    font-size: clamp(11px, 3.55vw, 20px);
+    line-height: calc(1.45 * var(--card-line-height-scale));
   }
 }
 
 @media (max-width: 500px) {
-  .program-card--open
-  .program-card__title,
   .program-card--adult
   .program-card__title {
     font-size: clamp(11px, 3.2vw, 16px);
